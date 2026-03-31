@@ -1,0 +1,124 @@
+:root {
+    --primary-text: #00ff73;
+    --secondary-text: #faf5e4;
+    --background-primary: #000503;
+    --background-secondary: #00110ea4;
+}
+
+
+
+body {
+    font-family: "Courier New", Courier, monospace;
+    background-color: var(--background-primary);
+    color: var(--primary-text);
+
+    background-image: url('imgs/city.jpeg');
+
+
+}
+
+h1 {
+    font-family: Fixedsys_Excelsior_WOFF2, Fixedsys_Excelsior_TTF, monospace;
+    color: var(--secondary-text);
+    padding: 5px;
+    font-size: 3em;
+    
+}
+
+.header {
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+
+
+.layout {
+    width: 900px;
+    margin: 0 auto;
+
+
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: auto 1fr;
+
+    
+}
+
+
+#sidebar {
+    background-color: var(--background-secondary);
+    display: flex;
+    flex-direction: column; /* STACK items vertically */
+    gap: 1rem;
+    padding: 7px;
+    margin-right: 7px;
+}
+
+#sidebar li {
+    padding: 7px;
+    cursor: pointer;
+    
+}
+
+#sidebar li:hover {
+    background-color: var(--background-primary);
+    
+}
+
+#sidebar li a {
+  display: block;
+  width: 100%;
+  color: var(--primary-text);
+}
+
+.active {
+    background-color: var(--background-primary);
+    color: var(--primary-text);
+}
+
+
+
+
+#content {
+    background-color: var(--background-secondary);
+    padding: 7px;
+    display: flex;
+    flex-direction: column;
+    min-height: 400px; /* optional, set to whatever height you need */
+}
+
+input, textarea {
+    background-color: var(--background-primary);
+    color: var(--primary-text);
+    border: none;
+    padding: 7px;
+    margin-bottom: 7px;
+}
+
+#guestbook-submit {
+    background-color: var(--primary-text);
+    color: var(--background-primary);
+    border: none;
+    padding: 7px;
+    cursor: pointer;
+}
+
+
+
+#banners {
+    margin-top: auto;
+}
+
+
+.footer {
+    width: 900px;
+    margin: 0 auto;
+}
+
+.inverted {
+    background-color: var(--primary-text);
+    color: var(--background-primary);
+}
+
+
